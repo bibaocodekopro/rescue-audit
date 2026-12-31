@@ -1,0 +1,19 @@
+{
+  "name": "rescue-audit",
+  "version": "0.1.0",
+  "description": "Quantified audit for AI-generated / vibe-coded codebases: duplication, masked errors, N+1, tests, risk score. Before/after comparison included.",
+  "type": "module",
+  "bin": {
+    "rescue-audit": "dist/cli.js"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "audit": "node dist/cli.js audit",
+    "test": "node --test dist/**/*.test.js"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^5.9.3"
+  }
+}
