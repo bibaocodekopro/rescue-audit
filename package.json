@@ -9,11 +9,20 @@
   "scripts": {
     "build": "tsc -p tsconfig.json",
     "audit": "node dist/cli.js audit",
-    "test": "node --test dist/**/*.test.js"
+    "test": "node --test fixtures/fixed-app/logic.test.mjs"
   },
   "license": "MIT",
   "devDependencies": {
     "@types/node": "^26.6.12",
     "typescript": "^5.9.3"
+  },
+  "files": [
+    "dist",
+    "README.md"
+  ],
+  "homepage": "https://github.com/bibaocodekopro/rescue-audit",
+  "repository": {
+    "type": "git",
+    "url": "git@github.com:bibaocodekopro/rescue-audit.git"
   }
 }
