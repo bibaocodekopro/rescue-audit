@@ -49,7 +49,7 @@ Bảng so sánh in ra: risk score, grade, số critical/high, % trùng lặp, t�
 - `fixtures/vibe-app/` — app “vibe-coded” điển hình: **risk 100/100, grade F**, 7 critical
   (empty catch, `.catch(() => null)`, SQL interpolation, hardcoded secret, N+1 ×3),
   8 high, 9 medium, 4 low, 2.7% trùng lặp, 0 test.
-- `fixtures/fixed-app/` — cùng tính năng sau rescue: **risk 0/100, grade A**, có test (ratio 0.42),
+- `fixtures/fixed-app/` — cùng tính năng sau rescue: **risk 0/100, grade A**, có test (ratio 0.34),
   SQL tham số hoá, batch query thay N+1, zod validate ở biên, lỗi nổi lên đúng HTTP status.
 
 Chạy thử:
@@ -59,7 +59,7 @@ node dist/cli.js audit fixtures/vibe-app --json /tmp/before.json
 node dist/cli.js audit fixtures/fixed-app --compare /tmp/before.json --md /tmp/before-after.md
 ```
 
-Kết quả đã đo: **risk 100 → 0** (−100%), critical 7 → 0, high 8 → 0, duplication 2.7% → 0%, test 0 → 0.42 ratio.
+Kết quả đã đo: **risk 100 → 0** (−100%), critical 7 → 0, high 8 → 0, duplication 2.7% → 0%, test 0 → 0.34 ratio.
 
 ## Dùng thật (không cần fixtures)
 
